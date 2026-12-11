@@ -1,0 +1,53 @@
+<!--
+WEB APIS USED:
+    1. Cat as a Service - cataas.com
+    2. Dog API - dog.ceo
+
+JS LIBS USED:
+    1. JQuery
+    2. Mousetrap - https://github.com/ccampbell/mousetrap - Simple keyboard shortcut handler
+-->
+
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Pet Finder</title>
+        <link rel="stylesheet" href="static/styles.css">
+        <link rel="icon" type="image/x-icon" href="https://cataas.com/cat/cute">
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script
+            src="https://craig.global.ssl.fastly.net/js/mousetrap/mousetrap.min.js?a4098"></script>
+        <script src="scripts/index.js"></script>
+    </head>
+    <body>
+        <nav>
+            <ul class="navbar">
+                <li class="nav-link active"><a
+                        href="index.html">Home</a></li>
+                <li class="nav-link"><a href="cats.html">Cats</a></li>
+                <li class="nav-link"><a href="dogs.html">Dogs</a></li>
+            </ul>
+        </nav>
+        <header class="header">
+            <h1 class="title">Pet Finder</h1>
+        </header>
+        <div class="content align-center">
+            <h2>Don't you LOVE cats & dogs????</h2>
+            <p>This website helps you find cute cats and dogs with the press of
+                a button!</p>
+        </div>
+        <div class="content flex align-center">
+            <h2 class="flex-item">Click me (or press C) for cats!</h2>
+            <h2 class="flex-item">Click me (or press D) for dogs!</h2>
+        </div>
+        <div class="content flex align-center">
+            <a href="cats.html" class="flex-item img-50"><img
+                    src="https://cataas.com/cat/cute" width="fill-parent"></a>
+            <a href="dogs.html" class="flex-item img-50"><img id="dog"
+                    width="fill-parent"></a>
+        </div>
+    </body>
+</html>

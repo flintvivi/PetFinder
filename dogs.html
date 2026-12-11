@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Dogs / Pet Finder</title>
+        <link rel="stylesheet" href="static/styles.css">
+        <link rel="icon" type="image/x-icon" href="https://cataas.com/cat/cute">
+        <script
+            src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script
+            src="https://craig.global.ssl.fastly.net/js/mousetrap/mousetrap.min.js?a4098"></script>
+        <script src="scripts/dogs.js"></script>
+    </head>
+
+    <body>
+        <nav>
+            <ul class="navbar">
+                <li class="nav-link"><a
+                        href="index.html">Home</a></li>
+                <li class="nav-link"><a href="cats.html">Cats</a></li>
+                <li class="nav-link active"><a href="dogs.html">Dogs</a></li>
+            </ul>
+        </nav>
+        <header class="header">
+            <h1 class="title">Dog Finder</h1>
+        </header>
+        <div class="flex">
+            <div class="content flex-item">
+                <img id="dog">
+            </div>
+            <div class="content flex-item">
+                <label for="breed">Breed:</label>
+                <select id="breed">
+                    <option value="hound">Hound</option>
+                    <option value="malamute">Malamute</option>
+                    <option value="retriever">Retriever</option>
+                    <option value="rottweiler">Rottweiler</option>
+                    <option value="pitbull">Pitbull</option>
+                    <option value="husky">Husky</option>
+                    <option value="samoyed">Samoyed</option>
+                    <option value="shiba">Shiba Inu</option>
+                    <option value="borzoi">Borzoi</option>
+                    <option value="random">Random</option>
+                </select><br><br>
+                <button id="submit">Random Dog!</button>
+            </div>
+        </div>
+    </body>
+</html>
